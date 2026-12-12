@@ -85,7 +85,7 @@ permalink: /terms/
 
 이 약관은 2026년 9월 17일부터 시행합니다.
 
-문의: [연락처 이메일]
+문의: barrierfreeteam@gmail.com
 
 ### 개정 이력
 
